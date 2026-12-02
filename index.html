@@ -1,12 +1,114 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Адресний атлас Покровської громади — незалежний геоінформаційний проєкт, методологія та зведені результати."><title>Адресний атлас Покровської громади | Pokrovsk Address Atlas</title><style>body{background:#0a1425;margin:0;padding:10px}</style></head><body>
-<style>#paa-portal{--bg:#101d35;--card:#1a3151;--line:#38577b;--text:#f3f7ff;--muted:#bfd1eb;--cyan:#89e5ff;--gold:#f1c877;font:16px/1.6 Arial,Helvetica,sans-serif;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:16px;max-width:1120px;margin:20px auto;overflow:hidden;box-sizing:border-box}#paa-portal *{box-sizing:border-box}#paa-portal .paa-hero{background:linear-gradient(135deg,#203b60,#142746);padding:30px}#paa-portal h1{font-size:clamp(25px,4vw,40px);line-height:1.2;margin:10px 0;color:var(--text)}#paa-portal h2{font-size:21px;color:var(--text);margin:0 0 12px}#paa-portal p{margin:8px 0;color:var(--muted)}#paa-portal .paa-kicker{font-size:12px;letter-spacing:1.3px;font-weight:700;color:var(--cyan)}#paa-portal .paa-content{padding:24px 30px}#paa-portal .paa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#paa-portal .paa-card{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:12px;min-width:0}#paa-portal .paa-card strong{display:block;font-size:clamp(24px,3vw,34px);color:var(--cyan);line-height:1.15}#paa-portal .paa-card span{display:block;margin-top:7px;color:var(--muted);font-size:14px}#paa-portal .paa-meter{height:12px;border-radius:20px;background:#344961;overflow:hidden;margin:12px 0}#paa-portal .paa-meter span{display:block;background:var(--cyan);width:100%;height:100%}#paa-portal .paa-section{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}#paa-portal a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}#paa-portal .paa-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#paa-portal .paa-links a{background:var(--card);padding:12px 15px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-weight:bold}#paa-portal .paa-links a:hover,#paa-portal .paa-links a:focus-visible{background:#29486c;outline:2px solid var(--cyan)}#paa-portal .paa-note{border-left:3px solid var(--gold);padding:10px 14px;background:var(--card);margin-top:16px}#paa-portal details{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}#paa-portal summary{cursor:pointer;color:var(--cyan);font-weight:bold}#paa-portal .paa-footer{border-top:1px solid var(--line);padding:16px 30px;font-size:13px;color:var(--muted)}@media(max-width:660px){#paa-portal .paa-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#paa-portal .paa-hero,#paa-portal .paa-content,#paa-portal .paa-footer{padding:18px}#paa-portal .paa-links{grid-template-columns:1fr}}#paa-portal .paa-compare{width:100%;border-collapse:collapse;font-size:14px}#paa-portal .paa-compare th,#paa-portal .paa-compare td{padding:9px 6px;text-align:right;border-bottom:1px solid var(--line)}#paa-portal .paa-compare th:first-child,#paa-portal .paa-compare td:first-child{text-align:left}#paa-portal .paa-compare th{color:var(--cyan)}#paa-portal .paa-card small{display:block;color:var(--muted);font-size:12px;margin-top:4px}</style>
-<section id="paa-portal" aria-label="Адресний атлас Покровської громади">
-<header class="paa-hero"><div class="paa-kicker">НЕЗАЛЕЖНИЙ ГЕОІНФОРМАЦІЙНИЙ ПРОЄКТ</div><h1>Адресний атлас Покровської громади</h1><p>Pokrovsk Address Atlas</p><p>Збереження адресної, архітектурної та історичної пам’яті засобами цифрової картографії та геопросторового аналізу.</p><p><strong>Публічна альфа-версія v1.0.0-alpha</strong> · дослідницький зріз v310 · 02.12.2026</p></header>
-<div class="paa-content"><h2>Результати дослідження</h2><div class="paa-grid"><div class="paa-card"><strong>24 496</strong><span>Активних адресних записів громади</span></div><div class="paa-card"><strong>44 215</strong><span>Контурів у дослідницькій базі</span></div><div class="paa-card"><strong>106</strong><span>Опрацьованих вулиць і провулків</span></div><div class="paa-card"><strong>6 451</strong><span>Прив’язаних адрес опрацьованої вибірки</span></div><div class="paa-card"><strong>1 199</strong><span>Записів про стан будівель</span></div><div class="paa-card"><strong>100%</strong><span>Покриття активної опрацьованої вибірки</span></div></div>
-<div class="paa-section"><h2>Реєстр перейменувань</h2><p><strong>108</strong> записів, зокрема 106 опрацьованих адресних об’єктів та два документально згадані об’єкти без підтверджених адрес. У релізі v310 уточнено історичні назви та примітки реєстру.</p></div><div class="paa-section"><h2>Адресне покриття</h2><p><strong>6 451 із 6 451</strong> активних адрес на 106 опрацьованих вулицях і провулках мають прив’язки.</p><div class="paa-meter" role="meter" aria-label="Покриття активної опрацьованої вибірки" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div><p>492 адреси без координат тимчасово вилучено з активного каталогу та збережено в резервному реєстрі. Відносно початкової вибірки (6 943 адреси) покриття становить 92,91%. Це не показник повноти всієї громади.</p><div class="paa-note"><p><strong>Обмеження якості.</strong> 866 схематичних контурів не є підтвердженими фізичними межами споруд; 145 адрес мають відхилення понад 5 м, 16 — кілька координат. Окремі адреси можуть використовувати спільні контури.</p></div></div>
-<div class="paa-section"><h2>Контрольний аудит</h2><div class="paa-grid"><div class="paa-card"><strong>22</strong><span>Нові умовні прив’язки</span></div><div class="paa-card"><strong>2 910</strong><span>Контурів перевірено на очищення</span></div><div class="paa-card"><strong>1 627</strong><span>Контурів вилучено з відображення</span></div><div class="paa-card"><strong>1 283</strong><span>Контурів залишено для перевірки</span></div><div class="paa-card"><strong>161</strong><span>Контрольне зауваження</span></div><div class="paa-card"><strong>106/106</strong><span>Об’єктів із повною прив’язкою активного каталогу</span></div></div><p>Очищення за просторовими критеріями не підтверджує фізичного зникнення споруди. Вилучені дані збережено для відновлення. Внутрішні перевірки цілісності пройдено; візуальне тестування робочого атласу в браузері не виконано.</p></div>
-<div class="paa-section"><h2>Методологія</h2><p>Нормалізація сучасних та історичних назв, інтеграція адресних джерел, зіставлення точок і контурів, аудит конфліктів, документальних статусів та контрольних лічильників. Для непідтверджених контурів застосовано явно позначену умовну геометрію. Дати станів зберігаються за найранішою документально підтвердженою згадкою.</p><p>Джерела дослідження: OpenStreetMap, Visicom, поштові довідники та офіційні документи. У публічній версії наведено лише власні зведені показники; права на поширення вихідних адресних даних і геометрії потребують окремої перевірки.</p><div class="paa-note"><p><strong>Межі публікації.</strong> Відкритий реліз містить зведену статистику й опис методики. Детальна карта, точні координати та поадресні відомості не оприлюднюються. Проєкт не є офіційним реєстром чи сервісом оперативного моніторингу.</p></div></div>
-<div class="paa-section"><h2>Документація / Documentation</h2><div class="paa-links"><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/README.md">Опис проєкту / README</a><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/METHODOLOGY.md">Методологія / Methodology</a><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/DATA_SOURCES.md">Джерела / Sources</a><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/CHANGELOG.md">Історія версій / Changelog</a><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/statistics.json">Статистика / JSON</a><a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/reports/STAGE310_PUBLIC_SUMMARY.md">Зведений аудит / STAGE310</a></div></div><details lang="en"><summary>English — project overview</summary><h2>Pokrovsk Address Atlas</h2><p>An independent geospatial research project preserving address, architectural and toponymic heritage. Research snapshot v310 (2 December 2026): 24,496 catalog entries, 44,215 footprints, and 1,199 condition records. All 6,451 active addresses in the 106 processed street objects have links; 492 addresses without coordinates are temporarily excluded and retained in a backup. Coverage of the original sample is 92.91%. The renaming register contains 108 entries, including two documented street objects without verified addresses. Schematic and ambiguous links remain.</p><p>The public release contains aggregate statistics and methodology only. No precise coordinates, address-level records or building geometry are published. Not an official registry or a live monitoring service.</p></details></div>
-<footer class="paa-footer">Дослідницький зріз від 02.12.2026 · <a href="https://oleksis.fun/">Авторський сайт</a></footer></section>
-</body></html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Адресний атлас Покровської громади — незалежний геоінформаційний проєкт, методологія та зведені результати.">
+<title>Адресний атлас Покровської громади | Pokrovsk Address Atlas</title>
+<style>
+body{background:#0a1425;margin:0;padding:10px}
+#paa-portal{--bg:#101d35;--card:#1a3151;--line:#38577b;--text:#f3f7ff;--muted:#bfd1eb;--cyan:#89e5ff;--gold:#f1c877;font:16px/1.6 Arial,Helvetica,sans-serif;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:16px;max-width:1120px;margin:20px auto;overflow:hidden;box-sizing:border-box}
+#paa-portal *{box-sizing:border-box}
+#paa-portal .paa-hero{background:linear-gradient(135deg,#203b60,#142746);padding:30px}
+#paa-portal h1{font-size:clamp(25px,4vw,40px);line-height:1.2;margin:10px 0;color:var(--text)}
+#paa-portal h2{font-size:21px;color:var(--text);margin:0 0 12px}
+#paa-portal p{margin:8px 0;color:var(--muted)}
+#paa-portal .paa-kicker{font-size:12px;letter-spacing:1.3px;font-weight:700;color:var(--cyan)}
+#paa-portal .paa-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#paa-portal .paa-language{display:inline-flex;gap:4px;border:1px solid var(--line);background:#101d35;border-radius:9px;padding:3px}
+#paa-portal .paa-language button{font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;border:0;background:transparent;color:var(--muted);padding:8px 12px;border-radius:6px}
+#paa-portal .paa-language button[aria-pressed="true"]{background:var(--cyan);color:#101d35}
+#paa-portal .paa-language button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#paa-portal .paa-content{padding:24px 30px}
+#paa-portal .paa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#paa-portal .paa-card{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:12px;min-width:0}
+#paa-portal .paa-card strong{display:block;font-size:clamp(24px,3vw,34px);color:var(--cyan);line-height:1.15}
+#paa-portal .paa-card span{display:block;margin-top:7px;color:var(--muted);font-size:14px}
+#paa-portal .paa-meter{height:12px;border-radius:20px;background:#344961;overflow:hidden;margin:12px 0}
+#paa-portal .paa-meter span{display:block;background:var(--cyan);width:100%;height:100%}
+#paa-portal .paa-section{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+#paa-portal a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+#paa-portal .paa-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#paa-portal .paa-links a{background:var(--card);padding:12px 15px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-weight:bold}
+#paa-portal .paa-links a:hover,#paa-portal .paa-links a:focus-visible{background:#29486c;outline:2px solid var(--cyan)}
+#paa-portal .paa-note{border-left:3px solid var(--gold);padding:10px 14px;background:var(--card);margin-top:16px}
+#paa-portal .paa-footer{border-top:1px solid var(--line);padding:16px 30px;font-size:13px;color:var(--muted)}
+@media(max-width:660px){#paa-portal .paa-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#paa-portal .paa-hero,#paa-portal .paa-content,#paa-portal .paa-footer{padding:18px}#paa-portal .paa-links{grid-template-columns:1fr}#paa-portal .paa-card{padding:13px}}
+@media(max-width:340px){#paa-portal .paa-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section id="paa-portal" aria-label="Адресний атлас Покровської громади" data-aria-en="Pokrovsk Address Atlas">
+<header class="paa-hero">
+<div class="paa-top"><div class="paa-kicker" data-en="INDEPENDENT GEOINFORMATION PROJECT">НЕЗАЛЕЖНИЙ ГЕОІНФОРМАЦІЙНИЙ ПРОЄКТ</div><div class="paa-language" role="group" aria-label="Мова сторінки" data-aria-en="Page language"><button type="button" data-language="uk" lang="uk" aria-label="Українська" aria-pressed="true">UA</button><button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div></div>
+<h1 data-en="Pokrovsk Address Atlas">Адресний атлас Покровської громади</h1>
+<p data-en="Address Atlas of the Pokrovsk Territorial Community">Pokrovsk Address Atlas</p>
+<p data-en="Preserving address, architectural and historical heritage through digital mapping and geospatial analysis.">Збереження адресної, архітектурної та історичної пам’яті засобами цифрової картографії та геопросторового аналізу.</p>
+<p><strong data-en="Public alpha release v1.0.0-alpha">Публічна альфа-версія v1.0.0-alpha</strong> · <span data-en="research snapshot v310 · 2 December 2026">дослідницький зріз v310 · 02.12.2026</span></p>
+</header>
+<div class="paa-content">
+<h2 data-en="Research results">Результати дослідження</h2>
+<div class="paa-grid">
+<div class="paa-card"><strong data-en="24,496">24 496</strong><span data-en="Active address records in the community">Активних адресних записів громади</span></div>
+<div class="paa-card"><strong data-en="44,215">44 215</strong><span data-en="Footprints in the research database">Контурів у дослідницькій базі</span></div>
+<div class="paa-card"><strong>106</strong><span data-en="Processed streets and lanes">Опрацьованих вулиць і провулків</span></div>
+<div class="paa-card"><strong data-en="6,451">6 451</strong><span data-en="Linked addresses in the processed sample">Прив’язаних адрес опрацьованої вибірки</span></div>
+<div class="paa-card"><strong data-en="1,199">1 199</strong><span data-en="Building condition records">Записів про стан будівель</span></div>
+<div class="paa-card"><strong>100%</strong><span data-en="Coverage of the active processed sample">Покриття активної опрацьованої вибірки</span></div>
+</div>
+<div class="paa-section"><h2 data-en="Street renaming register">Реєстр перейменувань</h2><p><strong>108</strong> <span data-en="entries, including 106 processed street objects and two documented objects without verified addresses. Release v310 refines historical names and register notes.">записів, зокрема 106 опрацьованих адресних об’єктів та два документально згадані об’єкти без підтверджених адрес. У релізі v310 уточнено історичні назви та примітки реєстру.</span></p></div>
+<div class="paa-section"><h2 data-en="Address coverage">Адресне покриття</h2><p><strong data-en="6,451 of 6,451">6 451 із 6 451</strong> <span data-en="active addresses across the 106 processed streets and lanes have links.">активних адрес на 106 опрацьованих вулицях і провулках мають прив’язки.</span></p>
+<div class="paa-meter" role="meter" aria-label="Покриття активної опрацьованої вибірки" data-aria-en="Coverage of the active processed sample" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span></span></div>
+<p data-en="492 addresses without coordinates have been temporarily removed from the active catalogue and retained in a backup register. Coverage of the original sample (6,943 addresses) is 92.91%. This is not a measure of coverage for the entire community.">492 адреси без координат тимчасово вилучено з активного каталогу та збережено в резервному реєстрі. Відносно початкової вибірки (6 943 адреси) покриття становить 92,91%. Це не показник повноти всієї громади.</p>
+<div class="paa-note"><p><strong data-en="Quality limitations.">Обмеження якості.</strong> <span data-en="866 schematic footprints are not verified physical building boundaries; 145 addresses have deviations exceeding 5 m, and 16 have multiple coordinates. Some addresses may share footprints.">866 схематичних контурів не є підтвердженими фізичними межами споруд; 145 адрес мають відхилення понад 5 м, 16 — кілька координат. Окремі адреси можуть використовувати спільні контури.</span></p></div></div>
+<div class="paa-section"><h2 data-en="Verification audit">Контрольний аудит</h2><div class="paa-grid">
+<div class="paa-card"><strong>22</strong><span data-en="New provisional address links">Нові умовні прив’язки</span></div>
+<div class="paa-card"><strong data-en="2,910">2 910</strong><span data-en="Footprints screened for cleanup">Контурів перевірено на очищення</span></div>
+<div class="paa-card"><strong data-en="1,627">1 627</strong><span data-en="Footprints removed from display">Контурів вилучено з відображення</span></div>
+<div class="paa-card"><strong data-en="1,283">1 283</strong><span data-en="Footprints retained for review">Контурів залишено для перевірки</span></div>
+<div class="paa-card"><strong>161</strong><span data-en="Audit findings">Контрольне зауваження</span></div>
+<div class="paa-card"><strong>106/106</strong><span data-en="Street objects with all active catalogue addresses linked">Об’єктів із повною прив’язкою активного каталогу</span></div>
+</div><p data-en="Cleanup based on spatial criteria does not confirm that a building has physically disappeared. Removed data are retained for recovery. Internal integrity checks passed; visual testing of the working atlas in a browser has not been performed.">Очищення за просторовими критеріями не підтверджує фізичного зникнення споруди. Вилучені дані збережено для відновлення. Внутрішні перевірки цілісності пройдено; візуальне тестування робочого атласу в браузері не виконано.</p></div>
+<div class="paa-section"><h2 data-en="Methodology">Методологія</h2>
+<p data-en="Normalisation of current and historical names, integration of address sources, matching of points and footprints, and auditing of conflicts, documented statuses and verification counts. Explicitly labelled provisional geometry is used for unverified footprints. Condition dates are recorded according to the earliest documented mention.">Нормалізація сучасних та історичних назв, інтеграція адресних джерел, зіставлення точок і контурів, аудит конфліктів, документальних статусів та контрольних лічильників. Для непідтверджених контурів застосовано явно позначену умовну геометрію. Дати станів зберігаються за найранішою документально підтвердженою згадкою.</p>
+<p data-en="Research sources: OpenStreetMap, Visicom, postal directories and official documents. The public version contains only the project's own aggregate indicators; redistribution rights for source address data and geometry require separate verification.">Джерела дослідження: OpenStreetMap, Visicom, поштові довідники та офіційні документи. У публічній версії наведено лише власні зведені показники; права на поширення вихідних адресних даних і геометрії потребують окремої перевірки.</p>
+<div class="paa-note"><p><strong data-en="Publication scope.">Межі публікації.</strong> <span data-en="The open release contains aggregate statistics and a description of the methodology. Detailed maps, precise coordinates and address-level records are not published. The project is neither an official registry nor a live monitoring service.">Відкритий реліз містить зведену статистику й опис методики. Детальна карта, точні координати та поадресні відомості не оприлюднюються. Проєкт не є офіційним реєстром чи сервісом оперативного моніторингу.</span></p></div></div>
+<div class="paa-section"><h2 data-en="Documentation">Документація</h2><div class="paa-links">
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/README.md" data-en="Project overview / README">Опис проєкту / README</a>
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/METHODOLOGY.md" data-en="Methodology">Методологія</a>
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/DATA_SOURCES.md" data-en="Data sources">Джерела</a>
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/CHANGELOG.md" data-en="Changelog">Історія версій</a>
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/statistics.json" data-en="Statistics / JSON">Статистика / JSON</a>
+<a href="https://github.com/oleksisa/pokrovsk-address-atlas/blob/main/reports/STAGE310_PUBLIC_SUMMARY.md" data-en="Audit summary / STAGE310">Зведений аудит / STAGE310</a>
+</div></div>
+</div>
+<footer class="paa-footer"><span data-en="Research snapshot dated 2 December 2026">Дослідницький зріз від 02.12.2026</span> · <a href="https://oleksis.fun/" data-en="Author's website">Авторський сайт</a></footer>
+</section>
+<script>
+(function(){
+  const root=document.getElementById('paa-portal');
+  const items=Array.from(root.querySelectorAll('[data-en]')).map(el=>({el,uk:el.textContent,en:el.dataset.en}));
+  const ariaItems=[root,...root.querySelectorAll('[data-aria-en]')].map(el=>({el,uk:el.getAttribute('aria-label'),en:el.dataset.ariaEn}));
+  const buttons=Array.from(root.querySelectorAll('[data-language]'));
+  const meta=document.querySelector('meta[name="description"]');
+  const description={uk:meta.content,en:'Pokrovsk Address Atlas — an independent geoinformation research project, methodology and aggregate results.'};
+  const titles={uk:'Адресний атлас Покровської громади | Pokrovsk Address Atlas',en:'Pokrovsk Address Atlas | Independent Geoinformation Project'};
+  const key='paa-language-v1';
+  function setLanguage(lang,remember){
+    lang=lang==='en'?'en':'uk';
+    document.documentElement.lang=lang;
+    document.title=titles[lang];
+    meta.content=description[lang];
+    items.forEach(item=>{item.el.textContent=item[lang];});
+    ariaItems.forEach(item=>{item.el.setAttribute('aria-label',item[lang]);});
+    buttons.forEach(button=>{button.setAttribute('aria-pressed',String(button.dataset.language===lang));});
+    if(remember){try{localStorage.setItem(key,lang);}catch(e){}}
+  }
+  buttons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language,true)));
+  let saved='uk';try{saved=localStorage.getItem(key)||'uk';}catch(e){}
+  const requested=new URLSearchParams(location.search).get('lang');
+  setLanguage(requested==='en'||requested==='uk'?requested:saved,false);
+})();
+</script>
+</body>
+</html>
