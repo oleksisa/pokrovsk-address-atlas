@@ -1,0 +1,28 @@
+{
+  "release": "v1.0.0-alpha",
+  "research_version": "v302.3",
+  "data_as_of": "2026-12-01",
+  "release_prepared": "2026-12-02",
+  "community": {
+    "catalog_entries": 25066,
+    "footprints": 45975,
+    "unique_links": 12344,
+    "status_records": 1205,
+    "footprints_with_status": 383
+  },
+  "processed_subset": {
+    "street_objects": 95,
+    "addresses": 6641,
+    "linked_addresses": 6227,
+    "unresolved_addresses": 414,
+    "coverage_percent": 93.77,
+    "spatial_flags": 138
+  },
+  "limitations": [
+    "Coverage is for the processed subset only, not the whole community.",
+    "Links include provisional and shared geometry.",
+    "No browser test of research atlas was performed.",
+    "No direct read of updated official table in stage 302.3."
+  ],
+  "publication_scope": "Aggregate statistics and documentation only"
+}
