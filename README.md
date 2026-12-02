@@ -1,38 +1,37 @@
 # Pokrovsk Address Atlas | Адресний атлас Покровської громади
 
-**v1.0.0-alpha** · Research snapshot **v302.3** · Дані / data: 2026-12-01
+**v1.0.0-alpha** · Research snapshot **v310** · Дані / data: 2026-12-02
 
 ## Українською
 
-Незалежний дослідницький проєкт зі збереження адресної, топонімічної та архітектурної пам’яті Покровської громади. Поєднує цифрову картографію, нормалізацію адрес, зіставлення геопросторових джерел та контроль якості адресних прив’язок.
+Незалежний дослідницький проєкт зі збереження адресної, топонімічної та архітектурної пам’яті Покровської громади. Поєднує цифрову картографію, нормалізацію адрес, інтеграцію геопросторових джерел і контроль якості прив’язок.
 
 ### Результати дослідження
 
 | Показник | Значення |
 |---|---:|
-| Адресний каталог громади | 25 066 |
-| Контури будівель | 45 975 |
-| Записи про стан будівель | 1 205 |
-| Опрацьовані вулиці та провулки | 95 |
-| Адреси в опрацьованій вибірці | 6 641 |
-| Адреси з прив’язками у вибірці | 6 227 |
-| Невирішені адреси у вибірці | 414 |
-| Покриття вибірки | 93,77% |
-| Просторові відхилення понад 5 м, що потребують перевірки | 138 |
+| Активний адресний каталог громади | 24 496 |
+| Контури дослідницької бази | 44 215 |
+| Унікальні прив’язки громади | 12 434 |
+| Записи про стан будівель | 1 199 |
+| Опрацьовані вулиці та провулки | 106 |
+| Записи реєстру перейменувань | 108 |
+| Активні адреси опрацьованої вибірки | 6 451 |
+| Прив’язані адреси вибірки | 6 451 |
+| Невирішені активні адреси вибірки | 0 |
+| Покриття активної вибірки | 100% |
+| Тимчасово виключені адреси без координат | 492 |
+| Покриття відносно початкової вибірки (6 943 адреси) | 92,91% |
 
-Покриття характеризує лише 95 опрацьованих об’єктів, а не всю громаду. Прив’язки можуть бути орієнтовними або спільними. Атлас не є офіційним реєстром, кадастром чи джерелом для встановлення права власності. Статистика є дослідницьким зрізом, а не оперативним моніторингом.
+100% означає наявність прив’язки в активній опрацьованій вибірці, а не повноту всієї громади чи точність усіх фізичних меж. 866 контурів схематичні, 145 адрес мають просторові відхилення понад 5 м, 16 — множинні координати. Два документально згадані об’єкти в реєстрі перейменувань не мають підтверджених адрес. Тимчасово виключені записи збережено для відновлення.
 
 ### Публічна версія
 
-Відкритий реліз містить зведені показники та методологію, без поадресних записів, точних координат, геометрії будівель і карток пошкоджень. Повна дослідницька база не включена. Публікація даних потребує окремої оцінки безпеки та умов використання джерел.
+Відкритий реліз містить лише зведені результати, методологію та документацію. Поадресні записи, точні координати, геометрія, картки станів і сирі відповіді API не публікуються. Атлас не є офіційним реєстром, кадастром або оперативним моніторингом; поширення вихідних даних потребує окремої перевірки прав та безпеки.
 
 ## English
 
-An independent research project for preserving the address, toponymic and architectural heritage of the Pokrovsk community through digital cartography, address normalization, geospatial integration and quality control.
-
-The research snapshot contains 25,066 catalog entries, 45,975 building footprints and 1,205 building-condition records. Within the 95 processed street objects, 6,227 of 6,641 addresses have a link (93.77%); 414 remain unresolved. The coverage metric applies to this subset only. Links can be provisional or shared. This is not an official registry or a live damage-monitoring service.
-
-The public release contains aggregate statistics and documentation only, not the underlying address records, precise coordinates or building geometries. Data redistribution requires separate licensing and safety review.
+An independent research project preserving the address, toponymic and architectural heritage of the Pokrovsk community. The v310 snapshot contains 24,496 active catalog entries, 44,215 footprint records and 1,199 building-condition records. All 6,451 active addresses in the 106 processed street objects have a link. Coverage is 100% of the active subset or 92.91% of the original 6,943-address subset; 492 records without coordinates are temporarily excluded and backed up. The renaming register has 108 entries, including two documented objects without verified addresses. Schematic, shared and ambiguous links remain. The public release includes aggregate statistics and documentation only, not precise coordinates, building geometry or address-level records. Not an official registry or live monitoring service.
 
 ## Documentation / Документація
 
@@ -41,6 +40,7 @@ The public release contains aggregate statistics and documentation only, not the
 - [Data sources / Джерела](DATA_SOURCES.md)
 - [Changelog / Історія версій](CHANGELOG.md)
 - [Statistics / Статистика](statistics.json)
-- [Aggregate audit / Зведений аудит](reports/STAGE302_3_PUBLIC_SUMMARY.md)
+- [Current audit / Поточний аудит](reports/STAGE310_PUBLIC_SUMMARY.md)
+- [Previous audit / Попередній аудит](reports/STAGE302_3_PUBLIC_SUMMARY.md)
 
-Author website / Авторський сайт: https://oleksis.fun/
+Авторський сайт / Author website: https://oleksis.fun/

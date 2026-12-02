@@ -1,28 +1,46 @@
 {
   "release": "v1.0.0-alpha",
-  "research_version": "v302.3",
-  "data_as_of": "2026-12-01",
+  "research_version": "v310",
+  "data_as_of": "2026-12-02",
   "release_prepared": "2026-12-02",
   "community": {
-    "catalog_entries": 25066,
-    "footprints": 45975,
-    "unique_links": 12344,
-    "status_records": 1205,
-    "footprints_with_status": 383
+    "catalog_entries": 24496,
+    "footprints": 44215,
+    "unique_links": 12434,
+    "status_records": 1199,
+    "footprints_with_status": 384
   },
   "processed_subset": {
-    "street_objects": 95,
-    "addresses": 6641,
-    "linked_addresses": 6227,
-    "unresolved_addresses": 414,
-    "coverage_percent": 93.77,
-    "spatial_flags": 138
+    "street_objects": 106,
+    "addresses": 6451,
+    "linked_addresses": 6451,
+    "unresolved_addresses": 0,
+    "coverage_percent": 100,
+    "original_addresses": 6943,
+    "temporarily_excluded_without_coordinates": 492,
+    "coverage_of_original_subset_percent": 92.91,
+    "complete_street_objects": 106,
+    "schematic_contours": 866,
+    "spatial_flags": 145,
+    "multiple_coordinate_addresses": 16,
+    "total_control_flags": 161
+  },
+  "renaming_register": {
+    "records": 108,
+    "documented_without_verified_addresses": 2
+  },
+  "cleanup_stage_309_2": {
+    "reviewed": 2910,
+    "removed": 1627,
+    "retained": 1283,
+    "new_schematic_links": 22
   },
   "limitations": [
-    "Coverage is for the processed subset only, not the whole community.",
-    "Links include provisional and shared geometry.",
-    "No browser test of research atlas was performed.",
-    "No direct read of updated official table in stage 302.3."
+    "Coverage is for the active processed subset only, not the whole community.",
+    "Excluded addresses are backed up; exclusion does not establish nonexistence.",
+    "Schematic and shared links do not establish physical boundaries.",
+    "Contour removal does not establish physical destruction.",
+    "No browser test of the research atlas was performed."
   ],
   "publication_scope": "Aggregate statistics and documentation only"
 }

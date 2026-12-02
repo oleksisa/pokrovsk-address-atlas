@@ -1,6 +1,19 @@
 # Історія версій / Changelog
 
-## v1.0.0-alpha — public release candidate (2026-12-02)
+## v1.0.0-alpha — research snapshot v310 (2026-12-02)
+
+Оновлено публічний портал, зведену статистику та методологію. / Updated public portal, aggregate statistics and methodology.
+
+| Stage | Результат / Result |
+|---|---|
+| 303–307 | 100 опрацьованих об’єктів / 100 processed objects |
+| 308–308.3 | Нормалізація та аудит додаткових шести об’єктів / normalization and audit of six additional objects |
+| 309 | Повний аудит 106 об’єктів, 6 943 адреси / full audit of 106 objects and 6,943 addresses |
+| 309.1 | 492 адреси без координат тимчасово виключено з резервуванням / 492 records temporarily excluded and backed up |
+| 309.2 | 22 нові умовні прив’язки; 1 627 контурів вилучено; 6 451 активна адреса прив’язана / 22 schematic links, 1,627 contours removed, 6,451 active addresses linked |
+| 309.3–310 | 108 записів реєстру перейменувань, 106 опрацьованих об’єктів; уточнення історичних назв / 108 register records, 106 processed objects; historical-name corrections |
+
+## Previous snapshot v302.3 — public release candidate (2026-12-02)
 
 Research snapshot v302.3 (2026-12-01). First public package proposed: bilingual documentation, static portal and aggregate statistics only.
 

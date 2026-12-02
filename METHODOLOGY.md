@@ -11,14 +11,14 @@
 
 ### Метрики
 
-Покриття = адреси з прив’язкою / усі адреси опрацьованої вибірки × 100%. Для v302.3: 6 227 / 6 641 × 100% = 93,77%. Прив’язка не дорівнює незалежному підтвердженню фізичної межі будинку. Просторові прапорці понад 5 м — підстава для додаткової перевірки, а не автоматичний доказ помилки.
+Покриття = адреси з прив’язкою / усі адреси опрацьованої вибірки × 100%. Для v310: 6 451 / 6 451 × 100% = 100% активної вибірки; відносно початкової вибірки 6 451 / 6 943 × 100% = 92,91%. 492 адреси без координат тимчасово виключено з активного каталогу, збережено в резервному реєстрі. Прив’язка не дорівнює незалежному підтвердженню фізичної межі будинку. Просторові прапорці понад 5 м — підстава для додаткової перевірки, а не автоматичний доказ помилки.
 
 ### Обмеження
 
-414 адрес залишаються невирішеними, 138 прив’язок мають відхилення понад 5 м. У STAGE302.3 не проводилося візуального тестування HTML у браузері та прямого читання оновленої офіційної таблиці. Результати не слід використовувати як офіційне підтвердження стану нерухомості.
+У v310 невирішених активних адрес у вибірці немає, але 492 записи залишаються в резерві. 866 схематичних контурів, 145 відхилень понад 5 м та 16 адрес із множинними координатами потребують подальшої перевірки. Очищення контурів за просторовими критеріями не засвідчує фізичного знищення споруд. Візуального тестування робочого HTML у браузері не проводилося. Результати не слід використовувати як офіційне підтвердження стану нерухомості.
 
 ## English
 
 The research workflow normalizes settlement, street type, current and historical names, and house numbers; integrates address points and footprint geometry; reviews point-in-polygon relations, distances and conflicts; retains provisional/shared links as such; and validates runtime indexes, geometry IDs and release counts. Documentary status records retain the earliest substantiated date. No missing date or coordinate is invented. Coverage is calculated only over the processed subset. The public release exposes aggregate results, not the underlying geospatial records.
 
-The snapshot has 414 unresolved addresses and 138 links flagged for distances above 5 m. A link is not independent verification of a building boundary. Stage 302.3 did not include a browser test or direct access to the updated official table.
+The v310 active subset has no unresolved addresses, but 492 records without coordinates remain in backup. Active coverage is 100% (6,451/6,451); original-subset coverage is 92.91% (6,451/6,943). There are 866 schematic contours, 145 distance flags above 5 m and 16 multiple-coordinate addresses. A link is not independent verification of a building boundary. Contour cleanup is not proof of demolition. No browser test of the research HTML was performed.
